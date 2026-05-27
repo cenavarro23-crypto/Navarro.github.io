@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas laborales</title>
+    <link href="styles/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="ofertaslaborales.html">Ofertas laborales</a>
+    </nav>
+
+    <div class="container">
+        <h1>Oferta Laboral</h1>
+
+        <form class="formulario"
+              action="https://formspree.io/f/mojbedwe"
+              method="POST">
+
+            <!-- Nombre -->
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <!-- Email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <!-- Mensaje -->
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" required></textarea>
+
+            <!-- Checkbox -->
+            <h3>Lugar laboral</h3>
+
+            <label>
+                <input type="checkbox" name="lugar_laboral" value="Híbrido">
+                Híbrido
+            </label>
+
+            <label>
+                <input type="checkbox" name="lugar_laboral" value="Remoto">
+                Remoto
+            </label>
+
+            <label>
+                <input type="checkbox" name="lugar_laboral" value="Presencial">
+                Presencial
+            </label>
+
+            <!-- Radio buttons 1 -->
+            <h3>Rango salarial</h3>
+
+            <label>
+                <input type="radio" name="salario" value="1-2 SMMLV" required>
+                1 - 2 SMMLV
+            </label>
+
+            <label>
+                <input type="radio" name="salario" value="3-5 SMMLV">
+                3 - 5 SMMLV
+            </label>
+
+            <label>
+                <input type="radio" name="salario" value="Más de 5 SMMLV">
+                Más de 5 SMMLV
+            </label>
+
+            <!-- Radio buttons 2 -->
+            <h3>¿Documentos apostillados?</h3>
+
+            <label>
+                <input type="radio" name="apostillados" value="Sí" required>
+                Sí
+            </label>
+
+            <label>
+                <input type="radio" name="apostillados" value="No">
+                No
+            </label>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
